@@ -58,6 +58,7 @@ Whether you're a beginner, seasoned designer, or creative technologist, this lis
 
 ## Design Tools
 
+- [Tatany](https://tatany.app/ai-tattoo-generator) - Browser-based AI tattoo design studio with 12+ styles and printable stencil conversion.
 - [Figma](https://figma.com/) – Collaborative design tool.
 - [Sketch](https://sketch.com/) – Mac-based vector design tool.
 - [Adobe XD](https://www.adobe.com/products/xd.html) – Prototyping and wireframing tool.
